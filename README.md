@@ -14,7 +14,7 @@ A lightweight, open-source Chrome extension (Manifest V3) that automatically hid
 2. Open Chrome and navigate to `chrome://extensions/`.
 3. Enable **Developer mode** in the upper right corner.
 4. Click **Load unpacked** in the top left.
-5. Select the project directory (`YouTube Hide Most Relevant`).
+5. Select the project directory (`youtube-hide-most-relevant`).
 6. Visit `https://www.youtube.com/feed/subscriptions` to see it in action!
 
 ## Project Structure
@@ -26,6 +26,7 @@ A lightweight, open-source Chrome extension (Manifest V3) that automatically hid
 ├── icon48.png      # Extension manager icon (48x48)
 ├── icon128.png     # Web store / install icon (128x128)
 ├── README.md       # Documentation
+├── PRIVACY.md      # Privacy Policy
 └── LICENSE         # MIT License
 ```
 
