@@ -24,6 +24,10 @@ Features:
 - Lightweight & fast: Pure vanilla JavaScript with zero dependencies and no performance overhead.
 - Privacy focused: Does not collect, store, or transmit any user data.
 
+## Privacy Policy
+
+**Privacy Policy URL**: `https://github.com/shariqrsyed/youtube-hide-most-relevant/blob/main/PRIVACY.md`
+
 How to Use:
 1. Install the extension.
 2. Navigate to your YouTube Subscriptions page (youtube.com/feed/subscriptions).
